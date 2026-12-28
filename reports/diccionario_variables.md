@@ -13,7 +13,7 @@ pueden usar para predecir el impago.
 | `sub_grade` | Subdivisión de la calificación, como C4 | VARCHAR | Sí |
 | `purpose` | Finalidad declarada del préstamo | VARCHAR | Sí |
 | `application_type` | Solicitud individual o conjunta | VARCHAR | Sí |
-| `issue_d` | Mes de concesión del préstamo; define la cosecha | VARCHAR | Sí |
+| `issue_d` | Mes de concesión del préstamo; define la cosecha | VARCHAR | Sí, pero solo para separar los datos por fechas, no para predecir |
 | `emp_length` | Años que lleva trabajando el cliente | VARCHAR | Sí |
 | `home_ownership` | Situación de la vivienda: alquiler, hipoteca o propiedad | VARCHAR | Sí |
 | `annual_inc` | Ingresos anuales declarados | DOUBLE | Sí |
@@ -27,7 +27,7 @@ pueden usar para predecir el impago.
 | `pub_rec` | Registros públicos negativos, como quiebras o embargos | DOUBLE | Sí |
 | `revol_bal` | Saldo pendiente de crédito revolvente | DOUBLE | Sí |
 | `revol_util` | Porcentaje utilizado del crédito revolvente disponible | DOUBLE | Sí |
-| `loan_status` | Estado actual del préstamo | VARCHAR | No |
+| `loan_status` | Estado actual del préstamo | VARCHAR | Variable objetivo: de aquí sale `impago` |
 | `total_pymnt` | Total pagado por el cliente hasta la fecha | DOUBLE | No |
 | `total_rec_prncp` | Capital devuelto hasta la fecha | DOUBLE | No |
 | `out_prncp` | Capital pendiente de devolver | DOUBLE | No |
@@ -35,3 +35,4 @@ pueden usar para predecir el impago.
 | `collection_recovery_fee` | Comisión por la recuperación de la deuda | DOUBLE | No |
 | `last_pymnt_d` | Fecha del último pago | VARCHAR | No |
 | `last_fico_range_high` | Límite superior de la última puntuación FICO consultada | DOUBLE | No |
+`grade`, `sub_grade` e `int_rate` se conocen al conceder, pero salen del propio modelo de riesgo de Lending Club. Las variables marcadas con «No» no se usan para predecir la PD, pero `recoveries` y `out_prncp` servirán para calcular la LGD y la EAD en la Fase 5.
