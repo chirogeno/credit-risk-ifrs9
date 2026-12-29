@@ -1,2 +1,1 @@
-duckdb==2.0.0
-ipykernel
+printf "duckdb\npandas\npyarrow\nmatplotlib\nnumpy\nscipy\nscikit-learn\nxgboost\nipykernel\n" > requirements.txt
