@@ -17,7 +17,7 @@ Validación con 283.026 préstamos de 2015, un año que los modelos no vieron al
 | **Scorecard, 8 variables (elegida)** | **0,29** | **0,21** |
 
 - **Se elige la scorecard** porque se puede explicar cliente a cliente. XGBoost ordena mejor y se usa para detectar qué información le falta.
-- **Importa más la información que el algoritmo:** con las mismas 7 variables, XGBoost llega a 0,29. La mejora viene de añadir variables.
+- **Importa más la información que el algoritmo:** con solo 7 variables, XGBoost también se queda en 0,29, al nivel de la scorecard. Llega a 0,34 al usar 15.
 - **Aplicación:** con un mínimo de 525 puntos se aprueba al 91,5 % de los clientes y se evita el 16 % de los impagos.
 
 ![Préstamos e impago por puntuación](reports/img/3_distribucion_pd.png)
