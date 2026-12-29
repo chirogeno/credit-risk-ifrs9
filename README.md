@@ -68,4 +68,4 @@ Descarga `accepted_2007_to_2018Q4.csv.gz` de Kaggle en una carpeta `data/` y eje
 
 ## Autor
 
-David Chiriac
+David Chiriac. Proyecto desarrollado con Claude (Anthropic) como herramienta de apoyo.
